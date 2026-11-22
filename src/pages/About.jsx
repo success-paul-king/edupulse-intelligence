@@ -122,7 +122,7 @@ export default function About() {
       {/* INTRODUCTION */}
       <section className="page-hero container about-hero">
         <Reveal>
-          <span className="eyebrow">ABOUT EDUPULSE</span>
+          <span className="eyebrow">ABOUT EDUTRION</span>
           <h1>
             Better information.
             <br />
@@ -282,7 +282,7 @@ export default function About() {
       <section className="about-capabilities-section">
         <div className="container">
           <Reveal>
-            <span className="eyebrow">WHAT EDUPULSE IS DESIGNED TO DO</span>
+            <span className="eyebrow">WHAT EDUTRION IS DESIGNED TO DO</span>
             <h2 className="about-section-heading">
               Built for the challenges education faces every day.
             </h2>
@@ -371,7 +371,7 @@ export default function About() {
       {/* FOUNDERS */}
       <section className="container page-section about-founders-section">
         <Reveal>
-          <span className="eyebrow">THE PEOPLE BEHIND EDUPULSE</span>
+          <span className="eyebrow">THE PEOPLE BEHIND EDUTRION</span>
           <h2 className="about-section-heading">
             Meet the people building Edutrion.
           </h2>
